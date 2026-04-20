@@ -1,0 +1,10 @@
+config.json
+voice-samples/*.txt
+voice-samples/*.eml
+buildings/
+logs/
+output/
+.tmp/
+__pycache__/
+*.pyc
+.DS_Store

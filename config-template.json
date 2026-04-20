@@ -1,0 +1,25 @@
+{
+  "_comment": "Copy this to ~/.cre-vacancy-agent/config.json and fill in. DO NOT commit actual keys.",
+
+  "broker_name": "",
+  "firm_name": "",
+  "firm_phone": "",
+  "firm_address": "",
+  "submarket": "",
+
+  "apollo_api_key": "",
+  "leadmagic_api_key": "",
+  "firecrawl_api_key": "",
+
+  "gmail_email": "",
+
+  "target_buildings": [],
+  "do_not_email": [],
+
+  "schedule": {
+    "enabled": false,
+    "day": "monday",
+    "time": "07:00",
+    "timezone": "America/Los_Angeles"
+  }
+}
